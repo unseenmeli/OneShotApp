@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="t d">
+  <title id="t">OneShot flow: describe, generate, save, compile, run</title>
+  <desc id="d">Five steps left to right. Describe your idea in the Add App screen. Generate: the app calls the generation server at POST /create_app and gets component code. Save the code in InstantDB in the appslist entity. Compile on the device with Babel standalone. Run the app inside OneShot.</desc>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#fafafa"/></marker></defs>
+  <rect x="1" y="1" width="1198" height="258" rx="20" fill="#0b0b0c" stroke="#3f3f46" stroke-width="2"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <g fill="#18181b" stroke="#52525b" stroke-width="2">
+      <rect x="30" y="50" width="194" height="160" rx="16"/><rect x="262" y="50" width="194" height="160" rx="16"/><rect x="494" y="50" width="194" height="160" rx="16"/><rect x="726" y="50" width="194" height="160" rx="16"/>
+    </g>
+    <rect x="958" y="50" width="212" height="160" rx="16" fill="#fafafa" stroke="#fafafa" stroke-width="2"/>
+    <g stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ah)">
+      <path d="M228 130 H 256"/><path d="M460 130 H 488"/><path d="M692 130 H 720"/><path d="M924 130 H 952"/>
+    </g>
+    <g font-size="14" font-weight="600" letter-spacing="2" fill="#a1a1aa">
+      <text x="50" y="84">01</text><text x="282" y="84">02</text><text x="514" y="84">03</text><text x="746" y="84">04</text>
+    </g>
+    <text x="978" y="84" font-size="14" font-weight="600" letter-spacing="2" fill="#3f3f46">05</text>
+    <g font-size="24" font-weight="700" fill="#fafafa">
+      <text x="50" y="122">Describe</text><text x="282" y="122">Generate</text><text x="514" y="122">Save</text><text x="746" y="122">Compile</text>
+    </g>
+    <text x="978" y="122" font-size="24" font-weight="700" fill="#0b0b0c">Run</text>
+    <g font-size="14" fill="#d4d4d8">
+      <text x="50" y="152">Name and describe</text><text x="50" y="172">your idea</text>
+      <text x="282" y="152">POST /create_app</text><text x="282" y="172">returns component code</text>
+      <text x="514" y="152">InstantDB</text><text x="514" y="172">appslist entity</text>
+      <text x="746" y="152">On-device, with</text><text x="746" y="172">Babel standalone</text>
+    </g>
+    <g font-size="14" fill="#27272a"><text x="978" y="152">Rendered inside</text><text x="978" y="172">OneShot</text></g>
+    <text x="30" y="240" font-size="12" fill="#a1a1aa">Conceptual diagram</text>
+  </g>
+</svg>

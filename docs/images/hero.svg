@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="t d">
+  <title id="t">OneShot concept: a text idea becomes a running app</title>
+  <desc id="d">Conceptual illustration. On the left a text box reads "a tip calculator for dinner with friends". An arrow leads to an abstract phone outline showing a generic calculator layout. This is not a screenshot of the app.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#fafafa"/></marker>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#27272a"/><stop offset="1" stop-color="#0b0b0c"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="358" rx="24" fill="#0b0b0c" stroke="#3f3f46" stroke-width="2"/>
+  <!-- spot motif, a nod to the cheetah logo -->
+  <g fill="#1c1c1f">
+    <ellipse cx="70" cy="70" rx="26" ry="18" transform="rotate(-20 70 70)"/><ellipse cx="150" cy="300" rx="34" ry="22" transform="rotate(15 150 300)"/>
+    <ellipse cx="330" cy="40" rx="20" ry="14"/><ellipse cx="470" cy="320" rx="28" ry="18" transform="rotate(-10 470 320)"/>
+    <ellipse cx="660" cy="50" rx="30" ry="20" transform="rotate(25 660 50)"/><ellipse cx="760" cy="315" rx="22" ry="15"/>
+    <ellipse cx="1130" cy="60" rx="30" ry="20" transform="rotate(-15 1130 60)"/><ellipse cx="1110" cy="310" rx="24" ry="16" transform="rotate(20 1110 310)"/>
+    <ellipse cx="40" cy="190" rx="16" ry="11"/><ellipse cx="560" cy="170" rx="14" ry="10"/>
+  </g>
+  <!-- prompt card -->
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="90" y="92" font-size="15" font-weight="600" letter-spacing="2" fill="#a1a1aa">01 · DESCRIBE</text>
+    <rect x="90" y="112" width="380" height="136" rx="18" fill="#18181b" stroke="#52525b" stroke-width="2"/>
+    <text x="116" y="152" font-size="14" fill="#a1a1aa">Describe your app</text>
+    <text x="116" y="190" font-size="22" font-weight="600" fill="#fafafa">a tip calculator for</text>
+    <text x="116" y="220" font-size="22" font-weight="600" fill="#fafafa">dinner with friends</text>
+    <rect x="360" y="206" width="2" height="26" fill="#fafafa"/>
+    <!-- arrow -->
+    <path d="M500 180 H 640" stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ah)"/>
+    <text x="500" y="160" font-size="14" fill="#d4d4d8">generate, compile, run</text>
+    <!-- phone -->
+    <text x="700" y="52" font-size="15" font-weight="600" letter-spacing="2" fill="#a1a1aa">02 · RUN</text>
+    <rect x="700" y="68" width="190" height="270" rx="30" fill="url(#glow)" stroke="#e4e4e7" stroke-width="3"/>
+    <rect x="768" y="80" width="54" height="8" rx="4" fill="#52525b"/>
+    <rect x="720" y="108" width="150" height="22" rx="6" fill="#3f3f46"/>
+    <rect x="720" y="144" width="150" height="40" rx="10" fill="#18181b" stroke="#71717a" stroke-width="1.5"/>
+    <rect x="732" y="160" width="70" height="8" rx="4" fill="#a1a1aa"/>
+    <g fill="#27272a" stroke="#71717a" stroke-width="1.5">
+      <rect x="720" y="198" width="44" height="30" rx="8"/><rect x="773" y="198" width="44" height="30" rx="8"/><rect x="826" y="198" width="44" height="30" rx="8"/>
+    </g>
+    <rect x="720" y="248" width="150" height="40" rx="10" fill="#fafafa"/>
+    <rect x="750" y="264" width="90" height="8" rx="4" fill="#0b0b0c"/>
+    <text x="795" y="318" font-size="13" text-anchor="middle" fill="#a1a1aa">abstract layout</text>
+  </g>
+  <!-- tagline -->
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="950" y="170" font-size="34" font-weight="700" fill="#fafafa">One idea.</text>
+    <text x="950" y="212" font-size="34" font-weight="700" fill="#fafafa">One shot.</text>
+    <text x="950" y="246" font-size="15" fill="#d4d4d8">Runs inside your phone.</text>
+    <text x="1176" y="340" font-size="12" text-anchor="end" fill="#a1a1aa">Conceptual illustration, not a screenshot</text>
+  </g>
+</svg>

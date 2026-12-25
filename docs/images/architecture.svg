@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
+  <title id="t">OneShot architecture</title>
+  <desc id="d">The OneShot app on the phone contains the screens (login, home, add app, app view) and the code executor that uses Babel standalone. The screens talk to InstantDB for magic-code sign-in and reading and writing apps, protected by the appslist permission rules. The screens also call a separate generation server with POST /create_app and receive component code. The generation server is a separate project.</desc>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#fafafa"/></marker></defs>
+  <rect x="1" y="1" width="1198" height="398" rx="20" fill="#0b0b0c" stroke="#3f3f46" stroke-width="2"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- phone -->
+    <rect x="40" y="40" width="500" height="310" rx="28" fill="#111113" stroke="#e4e4e7" stroke-width="3"/>
+    <text x="68" y="76" font-size="14" font-weight="600" letter-spacing="2" fill="#a1a1aa">ONESHOT · EXPO / REACT NATIVE</text>
+    <rect x="68" y="100" width="444" height="100" rx="14" fill="#18181b" stroke="#52525b" stroke-width="2"/>
+    <text x="92" y="142" font-size="24" font-weight="700" fill="#fafafa">Screens</text>
+    <text x="92" y="172" font-size="15" fill="#d4d4d8">login · home · add app · app view · settings</text>
+    <path d="M310 202 V 244" stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#ah)"/>
+    <text x="326" y="228" font-size="13" fill="#a1a1aa">saved code</text>
+    <rect x="68" y="246" width="444" height="82" rx="14" fill="#18181b" stroke="#52525b" stroke-width="2"/>
+    <text x="92" y="284" font-size="24" font-weight="700" fill="#fafafa">codeExecutor</text>
+    <text x="92" y="310" font-size="15" fill="#d4d4d8">compiles and renders with Babel standalone</text>
+    <!-- InstantDB -->
+    <rect x="780" y="40" width="380" height="130" rx="18" fill="#18181b" stroke="#52525b" stroke-width="2"/>
+    <text x="806" y="84" font-size="24" font-weight="700" fill="#fafafa">InstantDB</text>
+    <text x="806" y="114" font-size="15" fill="#d4d4d8">appslist entity · magic-code auth</text>
+    <text x="806" y="140" font-size="15" fill="#d4d4d8">per-owner permission rules</text>
+    <!-- server -->
+    <rect x="780" y="220" width="380" height="130" rx="18" fill="#18181b" stroke="#a1a1aa" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="806" y="264" font-size="24" font-weight="700" fill="#fafafa">Generation server</text>
+    <text x="806" y="294" font-size="15" fill="#d4d4d8">separate project, not in this repository</text>
+    <text x="806" y="320" font-size="15" fill="#d4d4d8">POST /create_app</text>
+    <!-- links -->
+    <path d="M546 105 H 774" stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-start="url(#ah)" marker-end="url(#ah)"/>
+    <text x="660" y="88" font-size="13" text-anchor="middle" fill="#d4d4d8">sign in</text>
+    <text x="660" y="132" font-size="13" text-anchor="middle" fill="#d4d4d8">read and write apps</text>
+    <path d="M546 285 H 774" stroke="#fafafa" stroke-width="3" stroke-linecap="round" fill="none" marker-start="url(#ah)" marker-end="url(#ah)"/>
+    <text x="660" y="268" font-size="13" text-anchor="middle" fill="#d4d4d8">description out</text>
+    <text x="660" y="312" font-size="13" text-anchor="middle" fill="#d4d4d8">component code back</text>
+    <text x="40" y="382" font-size="12" fill="#a1a1aa">Conceptual diagram</text>
+  </g>
+</svg>
